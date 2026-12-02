@@ -194,25 +194,35 @@ Entre las posibles mejoras se encuentran:
 - Evaluar su desempeño bajo diferentes condiciones ambientales.
 - Facilitar la configuración de los servicios locales y remotos.
 
+
 ## Autoría y contribuciones
 
 Proyecto colaborativo desarrollado en la asignatura de Sistemas Inteligentes de la licenciatura en Matemáticas Aplicadas y Computación.
 
 Universidad Nacional Autónoma de México — FES Acatlán, 2026.
 
+### Equipo de desarrollo
+
+| Integrante | GitHub |
+|---|---|
+| Alan Castillo Camet | [@alanccamet](https://github.com/alanccamet) |
+| Diana Hernández Torres | [@Diana-Torres21](https://github.com/Diana-Torres21) |
+| Nombre del integrante | [@aliiiiscf](https://github.com/aliiiiscf) |
+
 ### Mi participación — Alan Castillo Camet
 
-- Liderazgo y coordinación del proyecto.
+- Liderazgo y coordinación del equipo.
 - Investigación de la problemática ambiental.
 - Identificación de usuarios potenciales y casos de uso.
 - Participación en el procesamiento de datos y modelado predictivo.
 - Comunicación y presentación de resultados.
 
-El repositorio conserva el historial de contribuciones del equipo original.
+### Repositorio original
 
-Repositorio de origen:
+Este repositorio es una versión independiente del proyecto colaborativo original y conserva el historial de contribuciones del equipo.
 
-[Diana-Torres21/Sistemas-Inteligentes](https://github.com/Diana-Torres21/Sistemas-Inteligentes)
+[Consultar repositorio original](https://github.com/Diana-Torres21/Sistemas-Inteligentes)
+
 
 ## Referencias
 
